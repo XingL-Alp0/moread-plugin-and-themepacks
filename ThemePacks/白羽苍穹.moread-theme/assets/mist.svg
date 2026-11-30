@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <filter id="n">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <rect width="280" height="280" filter="url(#n)" opacity="0.025"/>
+  <circle cx="94.2" cy="49.2" r="0.9" fill="#ffffff" fill-opacity="0.11"/>
+  <circle cx="149.3" cy="105.1" r="0.5" fill="#ffffff" fill-opacity="0.20"/>
+  <circle cx="19.7" cy="122.7" r="0.5" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="120.4" cy="225.0" r="0.6" fill="#ffffff" fill-opacity="0.14"/>
+  <circle cx="173.1" cy="256.4" r="0.8" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="263.8" cy="22.1" r="1.0" fill="#ffffff" fill-opacity="0.16"/>
+  <circle cx="47.5" cy="40.6" r="0.7" fill="#ffffff" fill-opacity="0.26"/>
+  <circle cx="57.0" cy="161.2" r="0.9" fill="#ffffff" fill-opacity="0.17"/>
+  <circle cx="152.4" cy="26.3" r="0.5" fill="#ffffff" fill-opacity="0.14"/>
+  <circle cx="186.9" cy="121.2" r="0.7" fill="#ffffff" fill-opacity="0.22"/>
+  <circle cx="127.8" cy="87.9" r="1.0" fill="#ffffff" fill-opacity="0.24"/>
+  <circle cx="73.5" cy="159.4" r="0.8" fill="#ffffff" fill-opacity="0.28"/>
+  <circle cx="199.7" cy="84.9" r="1.1" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="118.7" cy="206.9" r="0.6" fill="#ffffff" fill-opacity="0.20"/>
+  <circle cx="20.2" cy="183.7" r="1.0" fill="#ffffff" fill-opacity="0.21"/>
+  <circle cx="237.6" cy="91.6" r="0.9" fill="#ffffff" fill-opacity="0.22"/>
+  <circle cx="160.8" cy="128.6" r="1.0" fill="#ffffff" fill-opacity="0.29"/>
+  <circle cx="133.3" cy="182.7" r="0.5" fill="#ffffff" fill-opacity="0.24"/>
+</svg>

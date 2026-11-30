@@ -1,0 +1,47 @@
+白羽 · 苍穹  light  primary #2f6e86  secondary #a8813f
+组件颜色：
+  appBg              #d7e5ec
+  titlebarBg         #f0f5f8
+  sidebarBg          #cfdde4
+  surfaceBg          #ecf2f4
+  editorBg           #f1f6f6
+  paperBg            #fcfdfb
+  paperSoft          #ecf3f5
+  statusBg           #cbd8df
+  ink                #152730
+  inkSoft            #3a555f
+  muted              #57747f
+  faint              #859ba3
+  line               #c3d0d5
+  lineSoft           #d9e0e3
+  codeBg             #e1ebf0
+  codeInk            #14252d
+  codeHead           #dde9ee
+  tableHead          #deeaef
+  quoteBg            #e8eff1
+  selection          #bacfd6
+  diagramPrimary     #2f6e86
+  diagramSecondary   #a8813f
+
+对比度（阈值参考 validate.py）：
+  OK   正文 / 纸张              #152730 on #fcfdfb = 15.08 (>= 7.0)
+  OK   次要文字 / 纸张            #3a555f on #fcfdfb =  7.78 (>= 4.5)
+  OK   辅助文字 / 纸张            #57747f on #fcfdfb =  4.89 (>= 3.0)
+  OK   弱化文字 / 纸张            #859ba3 on #fcfdfb =  2.85 (>= 2.0)
+  OK   正文 / 工作区             #152730 on #ecf2f4 = 13.61 (>= 7.0)
+  OK   辅助文字 / 侧栏            #57747f on #cfdde4 =  3.59 (>= 3.0)
+  OK   代码文字 / 代码底           #14252d on #e1ebf0 = 13.02 (>= 7.0)
+  OK   主强调 / 纸张             #2f6e86 on #fcfdfb =  5.57 (>= 4.5)
+  OK   副强调 / 纸张             #a8813f on #fcfdfb =  3.50 (>= 3.0)
+  OK   按钮文字 / 主强调           #f8fbfc on #2f6e86 =  5.46 (>= 4.5)
+
+高亮 / 代码底：
+  OK   hlKeyword    #9c3d68 =  5.29 (>= 3.0)
+  OK   hlString     #2c6b4f =  5.22 (>= 3.0)
+  OK   hlNumber     #8a5a22 =  4.86 (>= 3.0)
+  OK   hlComment    #6f8590 =  3.19 (>= 2.2)
+  OK   hlFunction   #295f86 =  5.64 (>= 3.0)
+  OK   hlType       #6b4a86 =  5.88 (>= 3.0)
+  OK   hlAttr       #8a5f1e =  4.64 (>= 3.0)
+  OK   hlBuiltin    #256f74 =  4.81 (>= 3.0)
+  OK   hlMeta       #6b6350 =  4.92 (>= 3.0)

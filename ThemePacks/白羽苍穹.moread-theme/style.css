@@ -1,0 +1,257 @@
+/* ==========================================================================
+   白羽 · 苍穹 — 墨阅主题包 · 样式层
+   浅色 · 主强调 #2f6e86 · 副强调 #a8813f
+   钢青穹顶 / 圣光纸白 / 穹光金。组件颜色由 theme.json 写入，这里补质感与装饰。
+   ========================================================================== */
+
+html[data-theme] {
+  color-scheme: light;
+  --accent-contrast: #f8fbfc !important;
+  --line-strong: #99a7ad;
+  --sidebar-deep: #c5d2d9;
+  --green: #2f7a5a;
+  --blue: #2f5f9e;
+  --purple: #6d4f96;
+  --danger: #b03a4a;
+  --shadow-sm: 0 1px 2px rgba(27, 48, 59, 0.07), 0 2px 8px rgba(27, 48, 59, 0.05);
+  --shadow-md: 0 10px 30px rgba(27, 48, 59, 0.11), 0 2px 8px rgba(27, 48, 59, 0.06);
+  --shadow-lg: 0 28px 80px rgba(27, 48, 59, 0.18), 0 8px 24px rgba(27, 48, 59, 0.09);
+  --hl-keyword: #9c3d68;
+  --hl-string: #2c6b4f;
+  --hl-number: #8a5a22;
+  --hl-comment: #6f8590;
+  --hl-function: #295f86;
+  --hl-type: #6b4a86;
+  --hl-attr: #8a5f1e;
+  --hl-builtin: #256f74;
+  --hl-meta: #6b6350;
+  --radius-sm: 9px;
+  --radius-md: 13px;
+  --radius-lg: 19px;
+}
+
+/* 顶栏与状态栏：一道很淡的穹顶光 -------------------------------------------- */
+.titlebar {
+  border-bottom-color: color-mix(in srgb, var(--gold) 15%, var(--line-soft));
+  background-image: linear-gradient(
+    100deg,
+    color-mix(in srgb, var(--accent) 7%, transparent),
+    transparent 42%,
+    color-mix(in srgb, var(--gold) 5%, transparent)
+  );
+}
+
+.statusbar {
+  border-top-color: color-mix(in srgb, var(--accent) 14%, var(--line));
+  letter-spacing: 0.02em;
+  background-image: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 5%, transparent),
+    transparent 58%
+  );
+}
+
+/* 欢迎页：一团圣光 + 一层霜纹 ------------------------------------------------ */
+.welcome {
+  background-color: var(--surface);
+  background-image:
+    radial-gradient(
+      940px 560px at 76% 0%,
+      color-mix(in srgb, #ffffff 58%, transparent),
+      transparent 62%
+    ),
+    radial-gradient(
+      780px 480px at 86% 8%,
+      color-mix(in srgb, var(--gold) 6%, transparent),
+      transparent 60%
+    ),
+    radial-gradient(
+      860px 560px at 2% 98%,
+      color-mix(in srgb, var(--accent) 9%, transparent),
+      transparent 64%
+    ),
+    url(assets/mist.svg);
+  background-repeat: no-repeat, no-repeat, no-repeat, repeat;
+  background-position: center, center, center, left top;
+  background-size: auto, auto, auto, 280px 280px;
+}
+
+/* 标题 ---------------------------------------------------------------------- */
+.markdown-body h1 {
+  letter-spacing: 0.005em;
+  border-bottom-color: color-mix(in srgb, var(--accent) 16%, var(--line-soft));
+}
+
+.markdown-body h1::after {
+  width: 66px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+  box-shadow: 0 0 16px color-mix(in srgb, var(--gold) 45%, transparent);
+}
+
+.markdown-body h2 {
+  border-bottom-color: color-mix(in srgb, var(--gold) 18%, var(--line-soft));
+}
+
+.markdown-body h2::before {
+  content: "✧";
+  margin-right: 0.46em;
+  font-family: var(--font-ui);
+  font-size: 0.5em;
+  font-weight: 400;
+  color: var(--gold);
+  vertical-align: 0.32em;
+}
+
+/* 链接与引用 ---------------------------------------------------------------- */
+.markdown-body a {
+  border-bottom-color: color-mix(in srgb, var(--accent) 38%, transparent);
+}
+
+.markdown-body a:hover {
+  color: color-mix(in srgb, var(--gold) 88%, var(--ink));
+  border-bottom-color: color-mix(in srgb, var(--gold) 62%, transparent);
+  background: color-mix(in srgb, var(--gold) 7%, transparent);
+}
+
+.markdown-body blockquote {
+  position: relative;
+  padding: 0.95em 1.3em;
+  border-left-width: 2px;
+  border-left-color: color-mix(in srgb, var(--accent) 62%, var(--line));
+  border-radius: 0 13px 13px 0;
+  background-image: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 10%, transparent),
+    transparent 74%
+  );
+}
+
+.markdown-body blockquote::after {
+  content: "✦";
+  position: absolute;
+  right: 12px;
+  top: 2px;
+  font-size: 23px;
+  line-height: 1;
+  color: color-mix(in srgb, var(--gold) 40%, transparent);
+  pointer-events: none;
+}
+
+/* 代码块 -------------------------------------------------------------------- */
+.markdown-body pre,
+.code-block {
+  border-color: color-mix(in srgb, var(--accent) 17%, var(--line));
+  border-radius: 13px;
+}
+
+.markdown-body pre {
+  box-shadow: 0 20px 44px -36px rgba(27, 48, 59, 0.34);
+}
+
+.code-head {
+  background-image: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 7%, transparent),
+    transparent 70%
+  );
+}
+
+.code-lang {
+  color: color-mix(in srgb, var(--gold) 78%, var(--muted));
+  letter-spacing: 0.08em;
+}
+
+.markdown-body code {
+  background-color: color-mix(in srgb, var(--accent) 7%, var(--code-bg));
+  border-color: color-mix(in srgb, var(--accent) 14%, var(--line-soft));
+}
+
+/* 表格 ---------------------------------------------------------------------- */
+.markdown-body table {
+  border-color: color-mix(in srgb, var(--accent) 14%, var(--line));
+  border-radius: 9px;
+}
+
+.markdown-body thead th {
+  color: color-mix(in srgb, var(--ink) 90%, var(--accent));
+  border-bottom-color: color-mix(in srgb, var(--gold) 24%, var(--line));
+  letter-spacing: 0.02em;
+}
+
+/* 分隔线与选中 -------------------------------------------------------------- */
+.markdown-body hr {
+  background: color-mix(in srgb, var(--gold) 24%, var(--line));
+}
+
+.markdown-body hr::after {
+  content: "✧";
+  font-size: 11px;
+  color: color-mix(in srgb, var(--gold) 62%, var(--faint));
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
+/* 主按钮：钢青到暖金 -------------------------------------------------------- */
+.btn-primary {
+  background-image: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 86%, #ffffff) 0%,
+    var(--accent) 54%,
+    color-mix(in srgb, var(--accent) 76%, var(--gold)) 100%
+  );
+  box-shadow:
+    0 10px 26px -16px color-mix(in srgb, var(--accent) 80%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.46);
+}
+
+.btn-primary:hover {
+  background-image: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 78%, #ffffff) 0%,
+    var(--accent-strong) 56%,
+    color-mix(in srgb, var(--accent) 66%, var(--gold)) 100%
+  );
+}
+
+/* 自定义主页 ---------------------------------------------------------------- */
+.custom-home img {
+  border-radius: 13px;
+  border: 1px solid color-mix(in srgb, var(--gold) 20%, transparent);
+  box-shadow:
+    0 30px 66px -48px rgba(27, 48, 59, 0.42),
+    0 0 0 1px color-mix(in srgb, var(--ink) 4%, transparent),
+    0 0 42px -18px color-mix(in srgb, #fff6e2 90%, transparent);
+}
+
+.custom-home h1 + blockquote {
+  margin: 0.1em 0 1.5em;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: var(--font-reading);
+  font-size: 1.08em;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  color: color-mix(in srgb, var(--ink-soft) 86%, var(--gold));
+}
+
+.custom-home h1 + blockquote::after {
+  content: none;
+}
+
+.custom-home p > em:only-child {
+  color: var(--muted);
+  font-size: 0.92em;
+}
+
+/* 滚动条 -------------------------------------------------------------------- */
+::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--accent) 22%, var(--line));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+}

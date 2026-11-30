@@ -39,6 +39,7 @@
 | 松烟 · 青苔 | 深色 | `ThemePacks/松烟青苔.moread-theme.zip` |
 | 落霞 · 陶土 | 深色 | `ThemePacks/落霞陶土.moread-theme.zip` |
 | 星璃 · 星月书库 | 深色 · 角色主题 | `ThemePacks/星璃_星月书库.moread-theme.zip` |
+| 白羽 · 苍穹 | 浅色 · 取色主题 | `ThemePacks/白羽苍穹.moread-theme.zip` |
 
 导入：「主题工作室 → 主题包 → 导入主题包」，或把 zip 拖进窗口。导入会整体替换当前主题，不改文档。
 
@@ -64,6 +65,7 @@
 | 松烟 · 青苔 | `themepack-松烟青苔` | `songyan-qingtai.moread-theme.zip` |
 | 落霞 · 陶土 | `themepack-落霞陶土` | `luoxia-taotu.moread-theme.zip` |
 | 星璃 · 星月书库 | `themepack-星璃_星月书库` | `xingli-xingyue-shuku.moread-theme.zip` |
+| 白羽 · 苍穹 | `themepack-白羽苍穹` | `baiyu-cangqiong.moread-theme.zip` |
 
 示例（列出全部 Release，按标签筛选）：
 
