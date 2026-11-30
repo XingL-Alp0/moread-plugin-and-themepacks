@@ -17,6 +17,13 @@
 
 安装：墨阅「设置 → 插件管理 → 安装插件（.zip）」选择对应 zip。桌面与 Android 通用；Android 只能通过 zip 安装到应用私有目录。
 
+每个插件的 GitHub Release（可直接下载 zip）：
+
+- [moread-sample 1.0.0](https://github.com/XingL-Alp0/moread-plugin-and-themepacks/releases/tag/plugin-moread-sample-v1.0.0)
+- [moread-dividers 1.0.0](https://github.com/XingL-Alp0/moread-plugin-and-themepacks/releases/tag/plugin-moread-dividers-v1.0.0)
+- [moread-office 1.1.0](https://github.com/XingL-Alp0/moread-plugin-and-themepacks/releases/tag/plugin-moread-office-v1.1.0)
+- [moread-en 1.0.0](https://github.com/XingL-Alp0/moread-plugin-and-themepacks/releases/tag/plugin-moread-en-v1.0.0)
+
 - 插件启用后，桌面格式栏出现该插件的图标按钮，手机收进「插件」下拉。
 - 有 `commands` 的插件会在「更多」菜单增加导入 / 导出 / 工具命令（导入命令也会出现在欢迎页）。
 - 插件是可执行本地代码，墨阅不做沙箱；只安装可信来源。
