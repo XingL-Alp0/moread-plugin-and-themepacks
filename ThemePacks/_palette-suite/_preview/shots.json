@@ -1,0 +1,82 @@
+{
+  "shots": [
+    {
+      "slug": "xuancai",
+      "name": "宣纸 · 朱砂",
+      "mode": "light",
+      "welcome": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\welcome.html",
+      "welcomePng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\welcome.png",
+      "welcomeFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\welcomeFull.html",
+      "welcomeFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\welcomeFull.png",
+      "reading": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\reading.html",
+      "readingPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\reading.png",
+      "readingFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\readingFull.html",
+      "readingFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\xuancai\\readingFull.png"
+    },
+    {
+      "slug": "qingci",
+      "name": "青瓷 · 烟雨",
+      "mode": "light",
+      "welcome": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\welcome.html",
+      "welcomePng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\welcome.png",
+      "welcomeFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\welcomeFull.html",
+      "welcomeFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\welcomeFull.png",
+      "reading": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\reading.html",
+      "readingPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\reading.png",
+      "readingFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\readingFull.html",
+      "readingFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\qingci\\readingFull.png"
+    },
+    {
+      "slug": "ouhe",
+      "name": "藕荷 · 晚照",
+      "mode": "light",
+      "welcome": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\welcome.html",
+      "welcomePng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\welcome.png",
+      "welcomeFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\welcomeFull.html",
+      "welcomeFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\welcomeFull.png",
+      "reading": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\reading.html",
+      "readingPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\reading.png",
+      "readingFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\readingFull.html",
+      "readingFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\ouhe\\readingFull.png"
+    },
+    {
+      "slug": "moye",
+      "name": "墨夜 · 深蓝",
+      "mode": "dark",
+      "welcome": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\welcome.html",
+      "welcomePng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\welcome.png",
+      "welcomeFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\welcomeFull.html",
+      "welcomeFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\welcomeFull.png",
+      "reading": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\reading.html",
+      "readingPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\reading.png",
+      "readingFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\readingFull.html",
+      "readingFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\moye\\readingFull.png"
+    },
+    {
+      "slug": "songyan",
+      "name": "松烟 · 青苔",
+      "mode": "dark",
+      "welcome": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\welcome.html",
+      "welcomePng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\welcome.png",
+      "welcomeFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\welcomeFull.html",
+      "welcomeFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\welcomeFull.png",
+      "reading": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\reading.html",
+      "readingPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\reading.png",
+      "readingFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\readingFull.html",
+      "readingFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\songyan\\readingFull.png"
+    },
+    {
+      "slug": "luoxia",
+      "name": "落霞 · 陶土",
+      "mode": "dark",
+      "welcome": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\welcome.html",
+      "welcomePng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\welcome.png",
+      "welcomeFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\welcomeFull.html",
+      "welcomeFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\welcomeFull.png",
+      "reading": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\reading.html",
+      "readingPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\reading.png",
+      "readingFull": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\readingFull.html",
+      "readingFullPng": "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_preview\\luoxia\\readingFull.png"
+    }
+  ]
+}

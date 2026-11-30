@@ -1,0 +1,32 @@
+[
+    {
+        "slug":  "xuancai",
+        "state":  "{ \"type\": \"string\", \"value\": \"{\\\"pack\\\":\\\"宣纸 · 朱砂\\\",\\\"home\\\":true,\\\"homeHasImage\\\":true,\\\"primary\\\":\\\"#b23a28\\\",\\\"paper\\\":\\\"#fdfaf3\\\",\\\"ink\\\":\\\"#2c2419\\\",\\\"mode\\\":\\\"light\\\",\\\"customCss\\\":true,\\\"buttons\\\":[\\\"日期落款\\\",\\\"选中成引\\\"],\\\"toast\\\":\\\"已应用「宣纸 · 朱砂」\\\"}\" }",
+        "png":  "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_build\\verify\\xuancai.png"
+    },
+    {
+        "slug":  "qingci",
+        "state":  "{ \"type\": \"string\", \"value\": \"{\\\"pack\\\":\\\"青瓷 · 烟雨\\\",\\\"home\\\":true,\\\"homeHasImage\\\":true,\\\"primary\\\":\\\"#2f7a68\\\",\\\"paper\\\":\\\"#fbfdfb\\\",\\\"ink\\\":\\\"#1f2e29\\\",\\\"mode\\\":\\\"light\\\",\\\"customCss\\\":true,\\\"buttons\\\":[\\\"日期落款\\\",\\\"选中成引\\\"],\\\"toast\\\":\\\"已应用「青瓷 · 烟雨」\\\"}\" }",
+        "png":  "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_build\\verify\\qingci.png"
+    },
+    {
+        "slug":  "ouhe",
+        "state":  "{ \"type\": \"string\", \"value\": \"{\\\"pack\\\":\\\"藕荷 · 晚照\\\",\\\"home\\\":true,\\\"homeHasImage\\\":true,\\\"primary\\\":\\\"#7c5699\\\",\\\"paper\\\":\\\"#fdf8fb\\\",\\\"ink\\\":\\\"#2e2230\\\",\\\"mode\\\":\\\"light\\\",\\\"customCss\\\":true,\\\"buttons\\\":[\\\"日期落款\\\",\\\"选中成引\\\"],\\\"toast\\\":\\\"已应用「藕荷 · 晚照」\\\"}\" }",
+        "png":  "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_build\\verify\\ouhe.png"
+    },
+    {
+        "slug":  "moye",
+        "state":  "{ \"type\": \"string\", \"value\": \"{\\\"pack\\\":\\\"墨夜 · 深蓝\\\",\\\"home\\\":true,\\\"homeHasImage\\\":true,\\\"primary\\\":\\\"#7aa7f2\\\",\\\"paper\\\":\\\"#151a23\\\",\\\"ink\\\":\\\"#e6e9ef\\\",\\\"mode\\\":\\\"dark\\\",\\\"customCss\\\":true,\\\"buttons\\\":[\\\"日期落款\\\",\\\"选中成引\\\"],\\\"toast\\\":\\\"已应用「墨夜 · 深蓝」\\\"}\" }",
+        "png":  "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_build\\verify\\moye.png"
+    },
+    {
+        "slug":  "songyan",
+        "state":  "{ \"type\": \"string\", \"value\": \"{\\\"pack\\\":\\\"松烟 · 青苔\\\",\\\"home\\\":true,\\\"homeHasImage\\\":true,\\\"primary\\\":\\\"#86c9a0\\\",\\\"paper\\\":\\\"#131b16\\\",\\\"ink\\\":\\\"#e3ebe4\\\",\\\"mode\\\":\\\"dark\\\",\\\"customCss\\\":true,\\\"buttons\\\":[\\\"日期落款\\\",\\\"选中成引\\\"],\\\"toast\\\":\\\"已应用「松烟 · 青苔」\\\"}\" }",
+        "png":  "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_build\\verify\\songyan.png"
+    },
+    {
+        "slug":  "luoxia",
+        "state":  "{ \"type\": \"string\", \"value\": \"{\\\"pack\\\":\\\"落霞 · 陶土\\\",\\\"home\\\":true,\\\"homeHasImage\\\":true,\\\"primary\\\":\\\"#ea8f6d\\\",\\\"paper\\\":\\\"#1b1513\\\",\\\"ink\\\":\\\"#f0e6dd\\\",\\\"mode\\\":\\\"dark\\\",\\\"customCss\\\":true,\\\"buttons\\\":[\\\"日期落款\\\",\\\"选中成引\\\"],\\\"toast\\\":\\\"已应用「落霞 · 陶土」\\\"}\" }",
+        "png":  "D:\\dev\\tools\\mdreader-pro\\theme-packs\\_palette-suite\\_build\\verify\\luoxia.png"
+    }
+]

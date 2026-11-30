@@ -1,0 +1,29 @@
+{
+  "id": "moread-en",
+  "name": "English UI",
+  "version": "1.0.0",
+  "author": "MoRead",
+  "icon": "assets/icon.svg",
+  "description": "Turns the MoRead interface into English on desktop and Android. Document content, file names and user notes are never translated.",
+  "entry": "index.js",
+  "renderer": "ui.js",
+  "permissions": ["ui.translate"],
+  "commands": [
+    {
+      "id": "switch-en",
+      "label": "English interface",
+      "icon": "sparkles",
+      "group": "tools",
+      "description": "Translate the MoRead interface into English",
+      "script": "window.__moreadEn ? window.__moreadEn.enable() : app.toast('English UI is not active');"
+    },
+    {
+      "id": "switch-zh",
+      "label": "切换为中文",
+      "icon": "refresh",
+      "group": "tools",
+      "description": "Restore the Chinese interface",
+      "script": "window.__moreadEn ? window.__moreadEn.disable() : app.toast('英文界面未启用');"
+    }
+  ]
+}
